@@ -22,6 +22,8 @@ Example:
 !ban @SpookyGhost sharing pirated content
 ```
 
+> :warning: **NOTE: Please try to always ban users using the `!ban` command. If you Discord's native ban feature, the user will not receive a notification with a link to the Ban Appeals form!**
+
 ## Undoing Actions
 Whether you're granting a ban appeal or correcting a mistake, there will be times when you want to undo an action. Mutes, strikes, and bans can all be reversed using simple commands.
 
