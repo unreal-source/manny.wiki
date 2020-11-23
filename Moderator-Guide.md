@@ -58,7 +58,9 @@ Sometimes you want to clean up a channel after dealing with an incident. You can
 ```
 
 ## Locking Channels
-If things are getting out of hand in a channel and you can't 
+If things are getting out of hand in a channel and you can't keep up, you can use the `!lock` command to keep regular users from sending messages while you take care of business. When you're done, use the `!unlock` command on that same channel to restore permissions.
+
+Note: If you use this command with no arguments, it will lock the current channel. To lock a channel other than the one you're currently in, do `!lock <channel name here>`.
 
 ## The Mod Log
 The mod log is a channel that tracks the actions taken by moderators in the server. The log currently tracks mutes, strikes, bans, reason edits, and message purges. Each log entry includes the moderator, affected user, reason, case number, and timestamp.
