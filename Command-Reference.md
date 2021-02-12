@@ -42,10 +42,11 @@ Remove a strike from a user. This action is recorded in the mod log.
 - **reason (optional):** The reason this strike is being removed.
 
 ### Ban User
-#### `!ban user reason`
+#### `!ban user [--purge, -p] reason`
 Ban a user from the server. This action is recorded in the mod log.
 
 - **user:** The user you want to ban. Can be a name, mention, or ID.
+- **--purge, -p:** Purge all messages from this user in the last 24 hours.
 - **reason (optional):** The reason this user is being banned.
 
 ### Unban User
